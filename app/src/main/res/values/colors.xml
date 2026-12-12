@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="green_900">#073D2A</color>
+    <color name="green_800">#0B4F35</color>
+    <color name="green_700">#0E5C3E</color>
+    <color name="green_600">#14754F</color>
+    <color name="green_100">#DCEFE4</color>
+    <color name="green_050">#EEF7F1</color>
+
+    <color name="gold">#C9A45C</color>
+    <color name="gold_deep">#A8853F</color>
+    <color name="gold_light">#E9D7A9</color>
+    <color name="gold_pale">#F7F0DF</color>
+    <color name="gold_ripple">#40E9D7A9</color>
+
+    <color name="cream">#FBF8F0</color>
+    <color name="cream_white">#FFFEFB</color>
+    <color name="ink">#14251D</color>
+    <color name="ink_muted">#5F7167</color>
+    <color name="white">#FFFFFF</color>
+    <color name="white_70">#B3FFFFFF</color>
+    <color name="error">#B3261E</color>
+</resources>

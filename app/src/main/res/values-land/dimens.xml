@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="counter_size">208dp</dimen>
+    <dimen name="screen_padding">24dp</dimen>
+    <dimen name="counter_padding">20dp</dimen>
+    <dimen name="dhikr_card_margin">12dp</dimen>
+    <dimen name="reset_margin">12dp</dimen>
+    <dimen name="footer_margin">8dp</dimen>
+</resources>

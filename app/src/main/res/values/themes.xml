@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+
+    <style name="Theme.Tasbeeh" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="colorPrimary">@color/green_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/green_050</item>
+        <item name="colorOnPrimaryContainer">@color/green_900</item>
+        <item name="colorSecondary">@color/gold_deep</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">@color/gold_pale</item>
+        <item name="colorOnSecondaryContainer">@color/green_900</item>
+        <item name="colorTertiary">@color/gold</item>
+        <item name="colorSurface">@color/cream_white</item>
+        <item name="colorOnSurface">@color/ink</item>
+        <item name="colorSurfaceVariant">@color/cream</item>
+        <item name="colorOnSurfaceVariant">@color/ink_muted</item>
+        <item name="colorOutline">@color/gold_light</item>
+        <item name="colorOutlineVariant">@color/green_100</item>
+        <item name="colorError">@color/error</item>
+        <item name="android:colorBackground">@color/cream_white</item>
+        <item name="android:windowBackground">@drawable/bg_screen</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="fontFamily">sans-serif</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.Tasbeeh.Dialog</item>
+    </style>
+
+    <style name="Theme.Tasbeeh.Splash" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/green_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSurface">@color/green_900</item>
+        <item name="colorOnSurface">@color/cream_white</item>
+        <item name="android:colorBackground">@color/green_900</item>
+        <item name="android:windowBackground">@drawable/bg_splash</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="fontFamily">sans-serif</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.Tasbeeh.Dialog</item>
+    </style>
+
+    <style name="ThemeOverlay.Tasbeeh.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorPrimary">@color/green_700</item>
+        <item name="colorSecondary">@color/gold_deep</item>
+        <item name="colorSurface">@color/cream_white</item>
+        <item name="colorOnSurface">@color/ink</item>
+        <item name="colorOnSurfaceVariant">@color/ink_muted</item>
+        <item name="materialAlertDialogTitleTextStyle">@style/Widget.Tasbeeh.DialogTitle</item>
+    </style>
+
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Text colors: light for dark background -->
+    <color name="green_900">#E5F2E9</color>
+    <color name="green_800">#C6DDCF</color>
+    <color name="green_700">#A8D5B8</color>
+    <color name="green_600">#79BD98</color>
+    <color name="green_100">#294638</color>
+    <color name="green_050">#1C2A22</color>
+
+    <!-- Gold colors -->
+    <color name="gold">#D8B76F</color>
+    <color name="gold_deep">#E2C47D</color>
+    <color name="gold_light">#E9D7A9</color>
+    <color name="gold_pale">#5A4827</color>
+    <color name="gold_ripple">#40D8B76F</color>
+
+    <!-- Surface colors -->
+    <color name="cream">#202C25</color>
+    <color name="cream_white">#17221B</color>
+    <color name="ink">#F0F3ED</color>
+    <color name="ink_muted">#B2C0B5</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="white_70">#B3FFFFFF</color>
+    <color name="error">#FF8A80</color>
+</resources>

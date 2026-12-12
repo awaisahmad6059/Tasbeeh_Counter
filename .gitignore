@@ -1,0 +1,19 @@
+*.iml
+.gradle/
+.idea/
+.kotlin/
+/local.properties
+/keystore.properties
+*.jks
+*.keystore
+/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+/artifacts/
+.DS_Store
+.gradle-home/
+
+# Project exclude paths
+/app/build/
+/app/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/

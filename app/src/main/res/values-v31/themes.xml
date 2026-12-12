@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Android 12+ system splash, matched to the in-app splash screen. -->
+    <style name="Theme.Tasbeeh.Splash" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/green_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSurface">@color/green_900</item>
+        <item name="colorOnSurface">@color/cream_white</item>
+        <item name="android:colorBackground">@color/green_900</item>
+        <item name="android:windowBackground">@drawable/bg_splash</item>
+        <item name="android:windowSplashScreenBackground">@color/green_900</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_splash_emblem</item>
+        <item name="android:windowSplashScreenAnimationDuration">220</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="fontFamily">sans-serif</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.Tasbeeh.Dialog</item>
+    </style>
+
+</resources>

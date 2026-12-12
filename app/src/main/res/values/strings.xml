@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tasbeeh Counter</string>
+
+    <string name="header_eyebrow">DIGITAL DHIKR</string>
+    <string name="header_title">Tasbeeh</string>
+    <string name="header_subtitle">A quiet space for remembrance</string>
+
+    <string name="current_dhikr_label">CURRENT DHIKR</string>
+    <string name="change_dhikr">Change</string>
+    <string name="dhikr_card_description">Current dhikr: %1$s. Tap to choose a different dhikr.</string>
+
+    <string name="counter_default" translatable="false">0</string>
+
+    <string name="counter_description">Counter. Tap to add one.</string>
+    <string name="counter_accessibility">Count %1$d. Tap to add one.</string>
+    <string name="tap_to_count">TAP TO COUNT</string>
+
+    <string name="reset_counter">Reset Count</string>
+    <string name="reset_dialog_title">Reset counter?</string>
+    <string name="reset_dialog_message">Your current count of %1$d will be set back to 0. This cannot be undone.</string>
+    <string name="reset_confirm">Reset</string>
+    <string name="cancel">Cancel</string>
+
+    <string name="select_dhikr_title">Select Dhikr</string>
+    <string name="saved_locally">Count saved automatically on this device</string>
+
+    <string name="dhikr_subhanallah">SubhanAllah</string>
+    <string name="dhikr_alhamdulillah">Alhamdulillah</string>
+    <string name="dhikr_allahuakbar">Allahu Akbar</string>
+    <string name="dhikr_astaghfirullah">Astaghfirullah</string>
+    <string name="dhikr_durood">Durood Sharif</string>
+
+    <string name="dhikr_subhanallah_arabic" translatable="false">سُبْحَانَ اللَّهِ</string>
+    <string name="dhikr_alhamdulillah_arabic" translatable="false">الْحَمْدُ لِلَّهِ</string>
+    <string name="dhikr_allahuakbar_arabic" translatable="false">اللَّهُ أَكْبَرُ</string>
+    <string name="dhikr_astaghfirullah_arabic" translatable="false">أَسْتَغْفِرُ اللَّهَ</string>
+    <string name="dhikr_durood_arabic" translatable="false">اللَّهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ</string>
+</resources>
